@@ -1,0 +1,55 @@
+// mockData.ts
+import { SearchResult } from './search-types';
+
+export const mockData: SearchResult[] = [
+  {
+    id: 1,
+    title: "Getting Started with React",
+    description: "Learn the fundamentals of React, a JavaScript library for building user interfaces. Perfect for beginners.",
+    link: "https://react.dev/learn",
+    source: "react.dev",
+    content: "Comprehensive guide to get started with React.",
+    url: "https://react.dev/learn",
+    relevance: 90,
+  },
+  {
+    id: 2,
+    title: "Next.js Documentation",
+    description: "The official Next.js documentation - learn about Next.js features and API.",
+    link: "https://nextjs.org/docs",
+    source: "nextjs.org",
+    content: "In-depth documentation for Next.js, a React framework.",
+    url: "https://nextjs.org/docs",
+    relevance: 95,
+  },
+  {
+    id: 3,
+    title: "TypeScript Tutorial",
+    description: "Comprehensive TypeScript programming tutorial for beginners and advanced developers.",
+    link: "https://www.typescriptlang.org/docs/",
+    source: "typescriptlang.org",
+    content: "Learn TypeScript, a typed superset of JavaScript.",
+    url: "https://www.typescriptlang.org/docs/",
+    relevance: 85,
+  },
+  {
+    id: 4,
+    title: "MDN Web Docs",
+    description: "Resources for developers, by developers. Explore web technologies with comprehensive documentation.",
+    link: "https://developer.mozilla.org",
+    source: "developer.mozilla.org",
+    content: "Mozilla's documentation for web developers.",
+    url: "https://developer.mozilla.org",
+    relevance: 80,
+  },
+  {
+    id: 5,
+    title: "CSS Tricks",
+    description: "Tips, tricks, and techniques on using CSS in modern web development.",
+    link: "https://css-tricks.com",
+    source: "css-tricks.com",
+    content: "A website about CSS and web design tips.",
+    url: "https://css-tricks.com",
+    relevance: 75,
+  },
+];
